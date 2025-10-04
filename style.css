@@ -1,0 +1,253 @@
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:black;
+    text-align: center;
+    background-color:rgb(227, 206, 182);
+}
+
+header {
+    background-color: burlywood;
+    padding: 10px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 150px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+nav a {
+    margin: 0 8px;
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    transition: color 0.3s;
+    font-size: 20px;
+}
+
+nav a:hover {
+    color: #dfd2e0;
+}
+
+section {
+    min-height: 100vh;
+    padding: 60px 20px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#home {
+    padding-top: 5px;
+    background-image: url(img/background.jpg);
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.home-text {
+    max-width: 600px;
+    text-align: center;
+    color: black;
+    font-size: 30px;
+}
+
+.home-photo img {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    border-radius:50%;
+    box-shadow: 0 4px 10px rgb(0,0,0,0.2);
+}
+
+.home-photo img {
+    width: 400%;
+    max-width: 400px;
+    height: auto;
+    box-shadow:0 4px 10px black;
+    object-fit: cover;
+    border: 6px solid black;
+}
+
+.quote {
+  margin-top: 12px;
+  font-style: italic;
+  color: black;
+  font-size: 30px;
+}
+
+#about {
+    padding-top: 0px;
+    background-color: #bc9051;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: burlywood;
+    border-radius: 40px;
+    box-shadow: 0 8px 20px rgba(118, 82, 40, 0.6);
+    gap: 30px;
+}
+
+.about-photo img {
+    width: 300px;
+    height: 1.9;
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgb(223, 175, 119, 0.6);
+}
+
+.about-text {
+    flex: wrap;
+    text-align: left;
+    line-height: 1.0;
+    color: rgb(44, 34, 34);
+    font-size: 19px;
+}
+
+#skills {
+    padding: 60px 0;
+    background-image: url(img/skhb.jpg);
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.skills-box, .hobbies-box {
+    background: #e4ad60;
+    padding: 30px;
+    border-radius: 20px;
+    width: 400px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.skills-box:hover, .hobbies-box:hover{
+    box-shadow: 0 6px 12px #666; 
+    background: rgb(215, 199, 199); 
+    color: white;
+}
+.skills-box h2, .hobbies-box h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: rgb(44, 34, 34);
+}
+
+.skills-box ul, .hobbies-box ul {
+    padding-left: 20px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: rgb(44, 34, 34);
+}
+
+.skills-box li, .hobbies-box li {
+    margin-bottom: 10px;
+}
+
+#photos {
+    padding: 60px 0;
+    background-color: rgb(168, 114, 60);
+}
+
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.photo-item {
+    background: burlywood;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    padding: 30px;
+    text-align: center;
+}
+
+.photo-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.photo-item p {
+    font-size: 15px;
+    font-style: italic;
+    color: #4a2f0d;
+    margin: 0;
+    padding: 5px 0;
+}
+
+#message {
+    padding: 5opx;
+    background-image: url(img/skhb.jpg);
+}
+
+.message-container {
+    text-align: center;
+    background-color: burlywood;
+    padding: 60px;
+    margin: 60px;
+    border-radius: 30px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.message h2 {
+    color: #4b2e05;
+    font-size: larger;
+    margin-bottom: 20px;
+}
+
+.message h3 {
+    color: #5a3c0b;
+    font-size: larger;
+    margin-top: 35px;
+}
+
+.message p {
+    font-size: larger;
+    margin: 20px 0;
+    color: #3b2a12;
+}
+
+footer {
+    background-color: #e4ad60;
+    color: black;
+    padding: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
